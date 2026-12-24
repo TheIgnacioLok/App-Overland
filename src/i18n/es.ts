@@ -1,0 +1,45 @@
+export default {
+  'app.name': 'App Overland',
+  'tab.map': 'Mapa', 'tab.days': 'Días', 'tab.costs': 'Costos', 'tab.packing': 'Equipaje',
+  'saving': 'Guardando', 'saved': 'Guardado en este dispositivo', 'saveError': 'No se pudo guardar. Exporta un respaldo desde Mis viajes.',
+  'close': 'Cerrar', 'delete': 'Eliminar', 'cancel': 'Cancelar', 'add': 'Agregar',
+
+  'trips.title': 'Mis viajes', 'trips.new': 'Nuevo viaje', 'trips.defaultName': 'Viaje sin nombre', 'trips.name': 'Nombre del viaje',
+  'trips.backup': 'Exportar respaldo', 'trips.restore': 'Importar respaldo', 'trips.open': 'Abierto',
+  'trips.confirmDelete': '¿Eliminar "{name}"? No se puede recuperar.', 'trips.summary': '{points} {points:parada|paradas}, modificado el {date}',
+  'trips.badBackup': 'Ese archivo no es un respaldo de App Overland.', 'trips.restored': 'Viajes importados: {n}.',
+
+  'map.add': 'Agregar puntos', 'map.adding': 'Toca el mapa para agregar puntos', 'map.undo': 'Deshacer', 'map.redo': 'Rehacer', 'map.reverse': 'Invertir ruta', 'map.fit': 'Ver toda la ruta',
+  'map.empty': 'Toca el mapa para marcar la partida. Después toca un lugar lejano y la ruta se traza sola.',
+  'map.dragHint': 'Arrastra la línea para desviar la ruta.',
+  'map.nextMode': 'Cómo llegar al próximo punto', 'map.routing': 'Calculando ruta', 'map.loadError': 'No se pudo cargar el mapa. Revisa tu conexión.',
+  'map.offline': 'Sin conexión con el servicio de rutas. Hay tramos en línea recta por calcular.', 'map.noroute': 'No hay un camino conocido en algún tramo; quedó en línea recta.', 'map.retry': 'Reintentar',
+  'map.importGpx': 'Importar GPX', 'map.exportGpx': 'Exportar GPX', 'map.badGpx': 'No se pudo leer ese GPX.', 'map.importReplace': 'El GPX reemplazará los puntos de esta ruta. Puedes deshacerlo después.',
+  'map.route': 'Ruta en el mapa', 'map.profileRange': 'Altura entre {lo} y {hi} m', 'map.noElev': 'Sin datos de altura',
+  'mode.road': 'Por camino', 'mode.track': 'Más corta, con huellas', 'mode.straight': 'Línea recta',
+
+  'point.start': 'Partida', 'point.unnamed': 'Punto {n}', 'point.name': 'Nombre', 'point.kind': 'Tipo', 'point.mode': 'Cómo llegar', 'point.note': 'Notas', 'point.nights': 'Noches', 'point.booking': 'Reserva', 'point.bookBy': 'Reservar antes del',
+  'point.imported': 'Trazado importado de un GPX, con el tiempo calculado a 20 km/h. Se recalcula si mueves uno de sus extremos.', 'point.edit': 'Editar {name}', 'point.up': 'Subir {name}', 'point.down': 'Bajar {name}', 'point.vias': '{n} {n:punto|puntos} de paso',
+  'kind.via': 'Punto de paso', 'kind.stop': 'Parada', 'kind.camp': 'Campamento', 'kind.fuel': 'Bencina', 'kind.ferry': 'Barcaza', 'kind.border': 'Control fronterizo', 'kind.park': 'Parque', 'kind.sight': 'Atractivo',
+  'booking.none': 'No necesita', 'booking.pending': 'Pendiente', 'booking.done': 'Lista',
+
+  'days.empty': 'Traza una ruta en el mapa para ver los días del viaje.', 'days.howto': 'Marca una parada como campamento y el día termina ahí.',
+  'days.start': 'Fecha de salida', 'days.maxHours': 'Máximo de horas al volante por día', 'days.unpavedKmh': 'Velocidad en ripio y huella (km/h)', 'days.unpavedHint': 'Déjalo en 0 para usar la estimación del mapa.',
+  'days.day': 'Día {n}', 'days.sleep': 'Dormir en {name}', 'days.noSleep': 'Fin del viaje', 'days.rest': 'Días de descanso ahí: {n}', 'days.ferry': 'incluye {km} en barcaza',
+  'days.unpaved': '{km} sin pavimento', 'days.maxElev': 'hasta {m} m de altura', 'days.surfaceUnknown': 'Falta el tipo de camino en algún tramo; se calculó como pavimento.',
+  'warn.hours': 'Son {h} al volante, más que tu máximo de {max}.', 'warn.fuel': 'De {from} a {to} necesitas {l} y tu estanque alcanza para {tank} sin la reserva.', 'warn.booking': 'Reserva pendiente: {name}', 'warn.bookBy': 'Reserva pendiente: {name}, antes del {date}',
+  'warn.border': 'Pasa por {countries}. Revisa el paso fronterizo, su horario y los documentos.',
+  'days.surfaceNote': 'Los kilómetros sin pavimento dependen de lo anotado en OpenStreetMap, y puede faltar ripio.',
+  'days.total': '{days} {days:día|días}, {km}, {h} al volante',
+
+  'costs.total': 'Total estimado', 'costs.perDay': 'Por día', 'costs.perPerson': 'Por persona', 'costs.actual': 'Gastado',
+  'costs.vehicle': 'Bencina y vehículo', 'costs.kmL': 'Rendimiento en pavimento (km/L)', 'costs.kmLUnpaved': 'Rendimiento en ripio y huella (km/L)', 'costs.tank': 'Estanque (L)', 'costs.reserve': 'Reserva de estanque (%)', 'costs.price': 'Precio por litro ($)', 'costs.people': 'Personas',
+  'costs.fuel': '{l} para {km}', 'costs.noPrice': 'Escribe el precio por litro para sumar la bencina.', 'costs.expenses': 'Otros gastos', 'costs.empty': 'Agrega barcazas, peajes, parques o camping.',
+  'costs.name': 'Gasto', 'costs.category': 'Categoría', 'costs.planned': 'Estimado', 'costs.real': 'Real', 'costs.currency': 'Moneda', 'costs.rate': 'Pesos chilenos por 1 {cur}', 'costs.noRate': 'Falta el valor de {cur}; esos gastos no están en el total.', 'costs.deleteItem': 'Eliminar gasto {name}',
+  'expense.ferry': 'Barcaza', 'expense.toll': 'Peaje', 'expense.park': 'Parque', 'expense.lodging': 'Camping', 'expense.food': 'Comida', 'expense.spares': 'Repuestos', 'expense.other': 'Otro',
+
+  'pack.water': 'Lleva {l} litros de agua', 'pack.waterDetail': 'Para {people} {people:persona|personas} y {days} {days:día|días}, con la reserva incluida.', 'pack.perDay': 'Litros por persona al día', 'pack.reserve': 'Reserva de agua (%)',
+  'pack.templates': 'Agregar una lista ya hecha', 'template.weekend': 'Fin de semana', 'template.altiplano': 'Altiplano', 'template.patagonia': 'Patagonia',
+  'pack.progress': '{done} de {total} listos', 'pack.empty': 'Elige una lista para partir o agrega tus cosas una por una.', 'pack.name': 'Cosa que llevar', 'pack.qty': 'Cantidad', 'pack.who': 'Quién la lleva', 'pack.deleteItem': 'Quitar {name}',
+  'cat.vehicle': 'Vehículo', 'cat.recovery': 'Rescate y neumáticos', 'cat.water': 'Agua', 'cat.camp': 'Campamento', 'cat.kitchen': 'Cocina', 'cat.clothes': 'Ropa', 'cat.health': 'Salud', 'cat.documents': 'Documentos', 'cat.other': 'Otros',
+}
